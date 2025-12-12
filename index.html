@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!--structural elements-->
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Obadara Basit" />
+    <title>Simple Registration Form.</title>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <h2> Registration Form</h2>
+    <form id="Form" onsubmit="returnvalidateForm()">
+        <div>
+<label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required />
+        </div>
+        <br />
+        <div>
+             <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required />
+        </div>
+        <br />
+        <div>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required />
+        </div>
+         <br />
+         <div>
+         <label for="confirmPassword">Confirm Password:</label>
+        <input type="password" id="confirmPassword" name="confirm password" required></input>
+         </div>
+        <br />
+        <div>
+         <label for="age">Age:</label>
+        <input type="number" id="age" name="age" min="18" max="60" required>
+        </div>
+         <br />
+       <div>
+        <button type="submit">Submit</button>
+    </div> 
+    </form>
+</body>
+
+
+
+
+
+
+
+</html>
